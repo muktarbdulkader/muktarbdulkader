@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=34D399&center=true&vCenter=true&width=600&lines=Building+clean%2C+scalable+web+apps;Crafting+mobile+apps+with+Flutter;Turning+ideas+into+real-world+products;Exploring+AI%2C+Cloud+%26+Full-Stack+architecture" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=34D399&center=true&vCenter=true&width=650&lines=Building+clean%2C+scalable+web+apps;Crafting+mobile+apps+with+Flutter+%26+Firebase;Turning+ideas+into+real-world+products;Exploring+AI%2C+Cloud+%26+Full-Stack+architecture" alt="Typing animation" />
   </a>
 </p>
 
@@ -20,12 +20,17 @@
 
 ## 👨‍💻 About Me
 
-I'm a software engineer who loves turning ideas into **clean, scalable, and impactful** digital products. I enjoy solving real-world problems, working in teams, and learning something new every day across both frontend and backend.
+I'm a full-stack software engineer who builds **clean, scalable web and mobile products**, from React and Node.js backends to Flutter apps powered by Firebase. I like solving real-world problems, working in teams, and learning something new every day across frontend and backend.
+
+I'm currently going deeper into **AI/ML and cloud deployment**.
+
+**What I do best:** shipping complete products end to end: UI, API, database, and deployment.
 
 ```js
 const muktar = {
   role: "Software Engineer | Full-Stack Developer",
   focus: ["Modern web apps", "Mobile apps (Flutter)", "Backend APIs", "Great user experience"],
+  currentlyBuilding: "Flutter Study App (Flutter + Firebase)",
   currentlyExploring: ["AI & Machine Learning", "Cloud & Deployment", "Scalable architecture"],
   motto: "Learn. Build. Ship. Repeat.",
 };
@@ -51,16 +56,21 @@ const muktar = {
 
 ## 🌟 Featured Projects
 
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| 🎓 **English Learning Platform** | Interactive English learning built for growth and engagement. | [Live](https://english-master-academy.vercel.app/#/) |
-| 🤖 **Group Recommender System** | AI-powered MERN app that helps groups make smarter decisions together. | [Code](https://github.com/muktarbdulkader/Group-Recommender-System-AI-Based-MERN-Stack-) |
-| 🏫 **Campus-Connect** | Community platform connecting students, events, and campus life. | [Live](https://letasconnect.netlify.app/) |
-| 🛡️ **FamilyGuard** | Mobile app for family safety, helping parents and guardians look after their children. | [Code](https://github.com/muktarbdulkader/FamilyGuard) |
-| 📱 **Flutter Study App** | Mobile study app built with Flutter and Firebase. | In progress |
-| 💬 **Message** | A messaging app focused on usability and friendly design. | [Code](https://github.com/muktarbdulkader/message) |
-| 👥 **Group Web Information** | Organized platform for managing and collaborating on group info. | [Code](https://github.com/muktarbdulkader/group-web-information) |
-| ✅ **CodeAP To-Do List** | A simple, smart productivity planner to stay organized. | [Code](https://github.com/muktarbdulkader/codeAP_to-do-list) |
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 🤖 **Group Recommender System** | AI-powered app that helps groups make smarter decisions together. | MERN, AI | [Code](https://github.com/muktarbdulkader/Group-Recommender-System-AI-Based-MERN-Stack-) |
+| 🎓 **English Learning Platform** | Interactive English learning built for growth and engagement. | React, Web | [Live](https://english-master-academy.vercel.app/#/) |
+| 🛡️ **FamilyGuard** | Mobile app for family safety, helping parents and guardians look after their children. | Mobile | [Code](https://github.com/muktarbdulkader/FamilyGuard) |
+
+### More projects
+
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 🏫 **Campus-Connect** | Community platform connecting students, events, and campus life. | Web | [Live](https://letasconnect.netlify.app/) |
+| 📱 **Flutter Study App** | Mobile study app built with Flutter and Firebase. *(In progress)* | Flutter, Dart, Firebase | Coming soon |
+| 💬 **Message** | A messaging app focused on usability and friendly design. | Web | [Code](https://github.com/muktarbdulkader/message) |
+| 👥 **Group Web Information** | Organized platform for managing and collaborating on group info. | Web | [Code](https://github.com/muktarbdulkader/group-web-information) |
+| ✅ **CodeAP To-Do List** | A simple, smart productivity planner to stay organized. | JavaScript | [Code](https://github.com/muktarbdulkader/codeAP_to-do-list) |
 
 ---
 
@@ -93,7 +103,7 @@ const muktar = {
 
 ## 📫 Let's Connect
 
-I'm open to collaborations, internships, and interesting projects. Feel free to reach out!
+I'm open to **full-stack and Flutter internship roles**, collaborations, and interesting projects. Reach out through any link above!
 
 <p align="center">
   <strong>Thanks for visiting! Let's build something amazing together. ✨</strong>
